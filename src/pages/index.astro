@@ -1,3 +1,4 @@
+
 ---
 import BaseHead from '../components/BaseHead.astro';
 import Header from '../components/Header.astro';
@@ -6,45 +7,396 @@ import { SITE_TITLE, SITE_DESCRIPTION } from '../consts';
 ---
 
 <!doctype html>
-<html lang="en">
+<html lang="id">
 	<head>
-	 <BaseHead title={SITE_TITLE} description={SITE_DESCRIPTION} />
+		<BaseHead title={SITE_TITLE} description={SITE_DESCRIPTION} />
+		<meta name="viewport" content="width=device-width, initial-scale=1" />
 	</head>
 	<body>
 		<Header />
+
 		<main>
-			<h1>🧑‍🚀 Hello, Astronaut!</h1>
-			<p>
-				Welcome to the official <a href="https://astro.build/">Astro</a> blog starter template. This
-				template serves as a lightweight, minimally-styled starting point for anyone looking to build
-				a personal website, blog, or portfolio with Astro.
-			</p>
-			<p>
-				This template comes with a few integrations already configured in your
-				<code>astro.config.mjs</code> file. You can customize your setup with
-				<a href="https://astro.build/integrations">Astro Integrations</a> to add tools like Tailwind,
-				React, or Vue to your project.
-			</p>
-			<p>Here are a few ideas on how to get started with the template:</p>
-			<ul>
-				<li>Edit this page in <code>src/pages/index.astro</code></li>
-				<li>Edit the site header items in <code>src/components/Header.astro</code></li>
-				<li>Add your name to the footer in <code>src/components/Footer.astro</code></li>
-				<li>Check out the included blog posts in <code>src/content/blog/</code></li>
-				<li>Customize the blog post page layout in <code>src/layouts/BlogPost.astro</code></li>
-			</ul>
-			<p>
-				Have fun! If you get stuck, remember to <a href="https://docs.astro.build/"
-					>read the docs
-				</a> or <a href="https://astro.build/chat">join us on Discord</a> to ask questions.
-			</p>
-			<p>
-				Looking for a blog template with a bit more personality? Check out <a
-					href="https://github.com/Charca/astro-blog-template"
-					>astro-blog-template
-				</a> by <a href="https://twitter.com/Charca">Maxi Ferreira</a>.
-			</p>
+			<!-- HERO SECTION -->
+			<section class="hero">
+				<div class="hero-content">
+					<span class="eyebrow">TECHNOLOGY · AI · DIGITAL</span>
+
+					<h1>
+						Belajar Teknologi.<br />
+						<span>Bangun Peluang.</span>
+					</h1>
+
+					<p>
+						Eksplorasi dunia teknologi, kecerdasan buatan, dan
+						produktivitas digital melalui panduan praktis yang
+						mudah dipahami siapa saja.
+					</p>
+
+					<div class="hero-actions">
+						<a href="#artikel" class="button-primary">
+							Jelajahi Artikel
+						</a>
+						<a href="/about/" class="button-secondary">
+							Tentang Kami
+						</a>
+					</div>
+				</div>
+
+				<div class="hero-visual">
+					<div class="visual-card">
+						<span class="visual-label">THE DIGITAL WORLD</span>
+						<div class="visual-symbol">✳</div>
+						<div class="visual-caption">
+							<span>IDEAS</span>
+							<span>INNOVATION</span>
+							<span>GROWTH</span>
+						</div>
+					</div>
+				</div>
+			</section>
+
+			<!-- CATEGORY SECTION -->
+			<section class="categories">
+				<div class="section-heading">
+					<span class="eyebrow">EXPLORE TOPICS</span>
+					<h2>Jelajahi dunia digital</h2>
+				</div>
+
+				<div class="category-grid">
+					<a href="/categories/teknologi/" class="category-card">
+						<span class="category-icon">⌘</span>
+						<h3>Teknologi</h3>
+						<p>Perkembangan teknologi dan inovasi digital.</p>
+						<span class="category-arrow">↗</span>
+					</a>
+
+					<a href="/categories/artificial-intelligence/" class="category-card">
+						<span class="category-icon">✳</span>
+						<h3>Artificial Intelligence</h3>
+						<p>Mengenal AI dan penerapannya dalam kehidupan.</p>
+						<span class="category-arrow">↗</span>
+					</a>
+
+					<a href="/categories/web-development/" class="category-card">
+						<span class="category-icon">〈/〉</span>
+						<h3>Web Development</h3>
+						<p>Belajar membangun website dan aplikasi.</p>
+						<span class="category-arrow">↗</span>
+					</a>
+
+					<a href="/categories/produktivitas/" class="category-card">
+						<span class="category-icon">◷</span>
+						<h3>Produktivitas</h3>
+						<p>Tools dan strategi untuk bekerja lebih efektif.</p>
+						<span class="category-arrow">↗</span>
+					</a>
+				</div>
+			</section>
+
+			<!-- LATEST ARTICLES -->
+			<section class="articles" id="artikel">
+				<div class="section-heading">
+					<span class="eyebrow">LATEST STORIES</span>
+					<h2>Temukan wawasan baru</h2>
+					<p>
+						Artikel, panduan, dan informasi untuk membantu lo
+						memahami dunia digital.
+					</p>
+				</div>
+
+				<div class="empty-state">
+					<div class="empty-icon">✳</div>
+					<h3>Konten menarik segera hadir.</h3>
+					<p>
+						Kami sedang menyiapkan artikel pertama.
+						Nantikan pembaruan berikutnya.
+					</p>
+				</div>
+			</section>
+
+			<!-- NEWSLETTER / CTA -->
+			<section class="cta">
+				<div>
+					<span class="eyebrow">KEEP EXPLORING</span>
+					<h2>Teknologi terus berkembang. Jangan berhenti belajar.</h2>
+					<p>
+						Temukan ide baru dan perluas wawasan digital lo
+					di AulaDifa.
+					</p>
+				</div>
+				<a href="#artikel" class="button-primary">
+					Mulai Eksplorasi ↗
+				</a>
+			</section>
 		</main>
+
 		<Footer />
 	</body>
 </html>
+
+<style>
+	:global(body) {
+		margin: 0;
+		background: #ffffff;
+		color: #18231f;
+		font-family: Arial, Helvetica, sans-serif;
+	}
+
+	main {
+		max-width: 1160px;
+		margin: 0 auto;
+		padding: 0 28px;
+	}
+
+	.hero {
+		display: grid;
+		grid-template-columns: 1.1fr 0.9fr;
+		align-items: center;
+		gap: 65px;
+		padding: 105px 0 115px;
+	}
+
+	.eyebrow {
+		display: inline-block;
+		color: #39836a;
+		font-size: 11px;
+		font-weight: 700;
+		letter-spacing: 2px;
+	}
+
+	h1 {
+		margin: 22px 0;
+		font-size: clamp(40px, 5vw, 66px);
+		line-height: 1.1;
+		letter-spacing: -3px;
+	}
+
+	h1 span {
+		color: #39836a;
+	}
+
+	.hero-content > p {
+		max-width: 490px;
+		color: #68736e;
+		font-size: 16px;
+		line-height: 1.8;
+	}
+
+	.hero-actions {
+		display: flex;
+		flex-wrap: wrap;
+		gap: 14px;
+		margin-top: 32px;
+	}
+
+	.button-primary,
+	.button-secondary {
+		display: inline-block;
+		padding: 14px 22px;
+		border-radius: 6px;
+		font-size: 13px;
+		font-weight: 700;
+		text-decoration: none;
+	}
+
+	.button-primary {
+		background: #285b48;
+		color: white;
+	}
+
+	.button-primary:hover {
+		background: #1b4234;
+	}
+
+	.button-secondary {
+		border: 1px solid #dce4df;
+		color: #285b48;
+	}
+
+	.hero-visual {
+		padding: 15px;
+		background: #edf3ef;
+		border-radius: 18px;
+	}
+
+	.visual-card {
+		min-height: 320px;
+		padding: 28px;
+		border-radius: 12px;
+		background: #173c30;
+		color: white;
+		display: flex;
+		flex-direction: column;
+		justify-content: space-between;
+	}
+
+	.visual-label {
+		font-size: 10px;
+		letter-spacing: 3px;
+		color: #a8c8b6;
+	}
+
+	.visual-symbol {
+		font-size: 150px;
+		color: #a6d4b5;
+		text-align: center;
+		line-height: 1;
+	}
+
+	.visual-caption {
+		display: flex;
+		justify-content: space-between;
+		gap: 8px;
+		color: #c4d8cc;
+		font-size: 9px;
+		letter-spacing: 1px;
+	}
+
+	.categories,
+	.articles {
+		padding: 65px 0;
+	}
+
+	.section-heading {
+		margin-bottom: 35px;
+	}
+
+	h2 {
+		margin: 12px 0;
+		font-size: clamp(27px, 4vw, 38px);
+		letter-spacing: -1px;
+	}
+
+	.section-heading > p,
+	.category-card p,
+	.empty-state p {
+		color: #77817c;
+		font-size: 14px;
+		line-height: 1.7;
+	}
+
+	.category-grid {
+		display: grid;
+		grid-template-columns: repeat(4, 1fr);
+		gap: 18px;
+	}
+
+	.category-card {
+		position: relative;
+		padding: 25px 20px;
+		border: 1px solid #e8ede9;
+		border-radius: 10px;
+		color: inherit;
+		text-decoration: none;
+		transition: 0.2s;
+	}
+
+	.category-card:hover {
+		border-color: #8bb9a0;
+		transform: translateY(-4px);
+	}
+
+	.category-icon {
+		font-size: 27px;
+		color: #39836a;
+	}
+
+	.category-card h3 {
+		font-size: 16px;
+		margin: 22px 0 8px;
+	}
+
+	.category-card p {
+		font-size: 12px;
+	}
+
+	.category-arrow {
+		position: absolute;
+		right: 18px;
+		top: 20px;
+		color: #39836a;
+	}
+
+	.articles {
+		padding-bottom: 90px;
+	}
+
+	.empty-state {
+		padding: 55px 20px;
+		text-align: center;
+		border: 1px dashed #d8e3dc;
+		border-radius: 12px;
+		background: #fafcfb;
+	}
+
+	.empty-icon {
+		font-size: 35px;
+		color: #39836a;
+	}
+
+	.empty-state h3 {
+		margin-bottom: 8px;
+	}
+
+	.cta {
+		display: flex;
+		align-items: center;
+		justify-content: space-between;
+		gap: 30px;
+		padding: 45px;
+		margin-bottom: 80px;
+		border-radius: 14px;
+		background: #edf4ef;
+	}
+
+	.cta h2 {
+		max-width: 550px;
+		font-size: 30px;
+	}
+
+	.cta p {
+		color: #68736e;
+		font-size: 14px;
+		line-height: 1.7;
+	}
+
+	@media (max-width: 800px) {
+		.hero {
+			grid-template-columns: 1fr;
+			gap: 40px;
+			padding: 65px 0;
+		}
+
+		.category-grid {
+			grid-template-columns: repeat(2, 1fr);
+		}
+
+		.cta {
+			flex-direction: column;
+			align-items: flex-start;
+			padding: 30px;
+		}
+	}
+
+	@media (max-width: 480px) {
+		main {
+			padding: 0 18px;
+		}
+
+		h1 {
+			letter-spacing: -2px;
+		}
+
+		.category-grid {
+			grid-template-columns: 1fr;
+		}
+
+		.visual-card {
+			min-height: 250px;
+		}
+
+		.visual-symbol {
+			font-size: 110px;
+		}
+	}
+</style>
